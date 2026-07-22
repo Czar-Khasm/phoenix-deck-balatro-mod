@@ -1,8 +1,8 @@
 {
-	"id": "PhoenixDeck",
-	"name": "Phoenix Deck",
+	"id": "AceAttorneyCardSkins",
+	"name": "Friends of Phoenix Wright",
 	"author": [ "Khasm" ],
-	"description": "Just don't let Trucy anywhere near this",
+	"description": "Adds skins to each suit based on Ace Attorney. Just don't let Trucy anywhere near 'em!",
 	"prefix": "PhoenixDeck",
 	"badge_colour": "29adff",
 	"dependencies": [

@@ -50,7 +50,7 @@ SMODS.DeckSkin { key = "8bitdeckClubs",
 }
 SMODS.DeckSkin { key = "8bitdeckDiamonds",
     suit = "Diamonds",
-    loc_txt = "Dual Diamonds",
+    loc_txt = "Diamond Destinies",
     palettes = { 
         {   key = 'lc',
             ranks = { "2", "3", "4", "5", "6", "7", "8", "9", "10", "Jack", "Queen", "King", "Ace" },
