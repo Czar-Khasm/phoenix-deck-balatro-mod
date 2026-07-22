@@ -1,10 +1,10 @@
 {
-	"id": "AceAttorneyCardSkins",
+	"id": "PhoenixDeck",
 	"name": "Friends of Phoenix Wright",
 	"author": [ "Khasm" ],
-	"description": "Adds skins to each suit based on Ace Attorney. Just don't let Trucy anywhere near 'em!",
+	"description": "Adds skins to each suit based on Ace Attorney. Troupe Gramarye sends its regards!",
 	"prefix": "PhoenixDeck",
-	"badge_colour": "29adff",
+	"badge_colour": "29ADFF",
 	"dependencies": [
 		"Steamodded (>=1.0.0~ALPHA-1404b)"
 	],
